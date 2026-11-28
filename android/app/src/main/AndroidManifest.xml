@@ -2,7 +2,7 @@
     <!-- The app reads the QualiTrack API. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="QualiTrack"
+        android:label="Qualitrack-Entorno de pruebas"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
