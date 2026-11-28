@@ -4,7 +4,7 @@
 #   FIREBASE_SERVICE_ACCOUNT  -> JSON de una cuenta de servicio con rol
 #                                "Firebase App Distribution Admin"
 # Variable (Settings > Variables):
-#   API_BASE_URL              -> https://qualitrack-platform.onrender.com
+#   API_BASE_URL              -> https://<container-app>.<region>.azurecontainerapps.io
 name: Build APK and distribute
 
 on:
@@ -27,9 +27,12 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      # Pinned: Flutter 3.50 deprecates package:flutter/material.dart and
+      # `flutter analyze` fails on those infos.
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          flutter-version: 3.47.7
 
       - name: Create platform folders if missing
         run: |

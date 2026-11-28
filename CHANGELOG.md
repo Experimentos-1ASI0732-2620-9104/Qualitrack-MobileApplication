@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-11-28
+
+### Fixed
+- The APK workflow pins Flutter 3.47.7: Flutter 3.50 deprecates `package:flutter/material.dart` and `flutter analyze` stopped the build on those infos.
+
+### Changed
+- The APK workflow documents `API_BASE_URL` as the backend on Azure Container Apps.
+
 ## [1.1.0] - 2026-11-16
 
 ### Added
