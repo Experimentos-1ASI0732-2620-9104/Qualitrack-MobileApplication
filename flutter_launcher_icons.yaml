@@ -1,9 +1,9 @@
-# Android launcher icons, generated from the QualiTrack logo:
+# Android launcher icons, generated from the QualiTrack shield:
 #   dart run flutter_launcher_icons
 flutter_launcher_icons:
   image_path: "assets/icon/app_icon.png"
   android: true
   ios: false
-  # Android 8+ masks the icon (circle, squircle...): the foreground keeps the logo inside the safe zone.
+  # Android 8+ masks the icon (circle, squircle...): the shield stays inside the mask's safe zone.
   adaptive_icon_background: "#FFFFFF"
-  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
